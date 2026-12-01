@@ -5,9 +5,9 @@
     "type": "html",
     "region": "SoCal",
     "note": "Backbone. Static HTML table.",
-    "last_checked": "2026-12-01T02:07:01.883Z",
-    "status": "empty",
-    "count": 0,
+    "last_checked": "2026-12-01T08:12:12.251Z",
+    "status": "ok",
+    "count": 434,
     "active": true
   },
   {
@@ -16,9 +16,9 @@
     "type": "graphql",
     "region": "LA",
     "note": "Underground/techno; auto-captures most collectives.",
-    "last_checked": "2026-12-01T02:07:02.208Z",
+    "last_checked": "2026-12-01T08:12:13.057Z",
     "status": "ok",
-    "count": 259,
+    "count": 268,
     "active": true
   },
   {
@@ -27,7 +27,7 @@
     "type": "api",
     "region": "SoCal",
     "note": "Free key. + TicketWeb/Universe/FrontGate.",
-    "last_checked": "2026-12-01T02:07:03.835Z",
+    "last_checked": "2026-12-01T08:12:14.746Z",
     "status": "needs_key",
     "count": 0,
     "error": "TM_API_KEY not set",
@@ -39,7 +39,7 @@
     "type": "api",
     "region": "SoCal",
     "note": "Free key. Concerts by city.",
-    "last_checked": "2026-12-01T02:07:03.836Z",
+    "last_checked": "2026-12-01T08:12:14.747Z",
     "status": "needs_key",
     "count": 0,
     "error": "SEATGEEK_CLIENT_ID not set",
@@ -51,7 +51,7 @@
     "type": "api",
     "region": "SoCal",
     "note": "Free key. Artist watchlist tours.",
-    "last_checked": "2026-12-01T02:07:03.837Z",
+    "last_checked": "2026-12-01T08:12:14.747Z",
     "status": "needs_key",
     "count": 0,
     "error": "BIT_APP_ID not set",
@@ -63,9 +63,9 @@
     "type": "html",
     "region": "SoCal",
     "note": "Festival calendars (best-effort).",
-    "last_checked": "2026-12-01T02:07:03.837Z",
-    "status": "empty",
-    "count": 0,
+    "last_checked": "2026-12-01T08:12:14.748Z",
+    "status": "ok",
+    "count": 21,
     "active": true
   },
   {
@@ -74,9 +74,9 @@
     "type": "rss",
     "region": "LA",
     "note": "Rave New World + feeds (intel).",
-    "last_checked": "2026-12-01T02:07:04.262Z",
-    "status": "ok",
-    "count": 15,
+    "last_checked": "2026-12-01T08:12:15.504Z",
+    "status": "empty",
+    "count": 0,
     "active": true
   },
   {
@@ -85,7 +85,7 @@
     "type": "spa",
     "region": "SoCal",
     "note": "Exchange/Academy/Avalon. 403s datacenter IPs.",
-    "last_checked": "2026-12-01T02:07:04.364Z",
+    "last_checked": "2026-12-01T08:12:15.588Z",
     "status": "degraded",
     "count": 0,
     "error": "tixr blocked (403) — best-effort source",
@@ -97,7 +97,7 @@
     "type": "rss",
     "region": "SoCal",
     "note": "Reddit blocks datacenter IPs; runs from residential/CI.",
-    "last_checked": "2026-12-01T02:07:04.432Z",
+    "last_checked": "2026-12-01T08:12:16.153Z",
     "status": "degraded",
     "count": 0,
     "error": "reddit blocked (403 from datacenter IPs is expected)",
@@ -109,7 +109,7 @@
     "type": "manual",
     "region": "SoCal",
     "note": "Your hand-entered IG/Discord/SMS drops.",
-    "last_checked": "2026-12-01T02:07:04.487Z",
+    "last_checked": "2026-12-01T08:12:16.228Z",
     "status": "ok",
     "count": 1,
     "active": true
@@ -120,9 +120,9 @@
     "type": "html",
     "region": "SoCal",
     "note": "Workshops, pop-ups, networking, art, markets, community, free RSVPs.",
-    "last_checked": "2026-12-01T02:07:04.488Z",
-    "status": "ok",
-    "count": 109,
+    "last_checked": "2026-12-01T08:12:16.230Z",
+    "status": "empty",
+    "count": 0,
     "active": true
   },
   {
@@ -131,7 +131,7 @@
     "type": "html",
     "region": "LA",
     "note": "Tech, startup, creative, professional, social mixers (high signal for career + people).",
-    "last_checked": "2026-12-01T02:07:15.887Z",
+    "last_checked": "2026-12-01T08:12:16.341Z",
     "status": "empty",
     "count": 0,
     "active": true
@@ -142,7 +142,7 @@
     "type": "html",
     "region": "SoCal",
     "note": "LA County Library + LAPL — wholesome, free workshops, talks, community events.",
-    "last_checked": "2026-12-01T02:07:17.017Z",
+    "last_checked": "2026-12-01T08:12:18.221Z",
     "status": "empty",
     "count": 0,
     "active": true
@@ -153,7 +153,7 @@
     "type": "html",
     "region": "SoCal",
     "note": "Public Partiful pages only. Re-checks manual Partiful URLs.",
-    "last_checked": "2026-12-01T02:07:17.437Z",
+    "last_checked": "2026-12-01T08:12:18.623Z",
     "status": "empty",
     "count": 0,
     "active": true
@@ -164,9 +164,9 @@
     "type": "html",
     "region": "SoCal",
     "note": "LA electronic/underground events on DICE.",
-    "last_checked": "2026-12-01T02:07:17.438Z",
+    "last_checked": "2026-12-01T08:12:18.624Z",
     "status": "ok",
-    "count": 10,
+    "count": 11,
     "active": true
   },
   {
